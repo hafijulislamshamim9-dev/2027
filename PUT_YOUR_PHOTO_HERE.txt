@@ -1,0 +1,2 @@
+Add your photo to this folder and rename it to your-photo.jpg.
+The final screen will display assets/your-photo.jpg.
