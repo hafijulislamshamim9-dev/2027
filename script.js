@@ -1,7 +1,7 @@
 // =========================================================
 // PERSONALIZE THIS WEBSITE
 // =========================================================
-const CONFIG = {\n  // Bangladesh time (UTC+6): unlock at midnight on 1 January 2027.\n  unlockAt: "2027-01-01T00:00:00+06:00",
+const CONFIG = {\n  // Bangladesh time (UTC+6): unlock at midnight on 1 January 2026.\n  unlockAt: "2026-01-01T00:00:00+06:00",
   name: "Your special person", // Change the name shown on the final page.
   letter: `As another year begins, I hope life gives you more reasons to smile, more courage to chase your dreams, and more beautiful moments than you can count.
 
